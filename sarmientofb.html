@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Fritz Sarmiento</title>
+    <style>
+        @font-face {
+            font-family: "Genshin";
+            src: local("HYWenHei 85W"), url("fonts/genshin.ttf") format("truetype");
+        }
+
+        body {
+            margin: 0;
+            font-family: "Genshin", Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        nav {
+            background-color: #322fb7;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #6fb3ff;
+        }
+
+        .current {
+            font-weight: bold;
+        }
+
+        .pages a {
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .pages a:hover {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+
+        .pages a.current {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            color: #fff;
+            cursor: pointer;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .dropdown:hover .dropbtn {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown-menu {
+            visibility: hidden;
+            opacity: 0;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            min-width: 160px;
+            padding: 6px 0;
+            background-color: #fff;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: opacity 0.3s, visibility 0.3s;
+            z-index: 10;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            margin: 0;
+            padding: 8px 16px;
+            color: #333;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f0f0f0;
+            color: #322fb7;
+        }
+
+        .dropdown-menu a.current {
+            color: #322fb7;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .photo {
+            text-align: center;
+        }
+
+        .photo img {
+            display: block;
+            width: 50%;
+            height: auto;
+            border-radius: 8px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        main a {
+            color: #1a6fd1;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        main a:hover {
+            color: #0b3f7a;
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .side {
+            float: right;
+            width: 220px;
+            margin: 0 0 10px 20px;
+        }
+
+        .side.left {
+            float: left;
+            margin: 0 20px 10px 0;
+        }
+
+        figure img.contain {
+            object-fit: contain;
+            background-color: #fff;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        h2, .more {
+            clear: both;
+        }
+
+        @media (max-width: 600px) {
+            .side, .side.left {
+                float: none;
+                width: 100%;
+                margin: 0 0 15px;
+            }
+        }
+
+        .more {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="pages">
+            <a href="index.html">About the Group</a>
+            <a href="university.html">My University</a>
+        </div>
+        <div class="dropdown">
+            <span class="dropbtn">About Each Member &#9662;</span>
+            <div class="dropdown-menu">
+                <a href="sierraap.html">Sierra</a>
+                <a href="tamayods.html" >Tamayo</a>
+                <a href="capulijr.html">Capuli</a>
+                <a href="sarmientofb.html" class="current">Sarmiento</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <h1>About Fritz Edrick B. Sarmiento</h1>
+
+        <div class="photo img">
+            <img src="images/sarmiento.JPG" alt="Sarmiento">
+        </div>
+
+        <h2>Background</h2>
+        <p>
+            Greetings! My name is Fritz Edrick B. Sarmiento, a 3rd year college student at Bataan Peninsula State University.
+            I live in Balanga City, Bataan, currently 20 years old and my birthday is on August 8, 2006, side note I'm INC.
+            I'm a shy and introverted person, Im known as the quiet kid in every grade, but recently I have been starting to express my emotions more with my trusted friends and family.
+            I like to watch youtube, anime, read manga, play video games, listen to music, and tingker with my other hobbies.
+            My hobbies are building gundam model kits, keyboard customization, gaming, and solving a rubik's cube. specifically the 3x3 rubik's cube, I can solve it in under 1 minute.
+        </p>
+
+        <h2>Hobbies</h2>
+        <p>
+            Lets talk about my hobbies. I like playing video games ever since I was a kid, my first console was a playstation portable.
+            Though I started playing on a console, PC has been my main device for gaming because of how many games are available on PC, and how easy the controls are.
+            Gundam building is another hobby of mine, I like to build gundam model kits, and panel line them to make the details pop because some parts looks plain and boring without panel lining.
+            I also like to customize my mechanical keyboard, I like to change the keycaps and switches to make it sound more nice as I type.
+            Lastly, solving a rubik's cube has been a favorite pasttime of mine ever since my high school friends taught me how to solve it and competed with each other to see who can solve it the fastest.
+        </p>
+        <p>
+            Other than my hobbies, I have other things that I like to do in my free time.
+            like watching anime, reading manga, listening to music, and playing rhythm games.
+            Recently I started to continue watching this anime called "The Witch From Mercury", Its a gundam anime series that ended in 2023.
+            Watching gundam anime became a trigger for me to build a gundam models from its anime series. 
+            I also like playing rhythm games like osu and maimai, both games are different from each other but they are so fun to play with friends and challenging at the same time.
+        </p>
+
+        <div class="gallery">
+            <figure>
+                <img src="images/sarmiento-gundam.jpeg" alt="gundam">
+                <figcaption>Gundam</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sarmiento-keyboard.jpg" alt="mechanical keyboard">
+                <figcaption>Mechanical Keyboard</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sarmiento-rubikscube.jpg" alt="rubik's cube">
+                <figcaption>Rubik's Cube</figcaption>
+            </figure>
+        </div>
+
+        <h2>Interests</h2>
+        <p>
+            In recent years, well more like every since high school and watching anime, I have been interested in Japanese culture, from the language to the food, and music from Japan.
+            There is this japanese artist and her name is "Ado" and the way she sings is so unreal and unique and definitely opposite of how other japanese artists sing.
+            I could also name 2 more japanese artists that I would say are similar to ado and they are "Ringo Sheena" and "9Lana(ku-lana)" but they are still different from each other in their own way.
+            Other than individual artists, I also like japanese bands and idol groups, some of my favorite bands are "Ryokuoushoku Shakai", "Yoasobi", and "Radwimps" and some of my favorite idol groups are mostly from love live and those are "Liella", "μ's", and "Aqours".
+            I love each and every one of them because of their unique music style and how they perform on stage.
+        </p>
+
+        <div class="gallery">
+            <figure>
+                <img src="images/sarmiento-adologo.jpg" alt="ado">
+                <figcaption>Ado</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sarmiento-9lana.jpg" alt="9Lana">
+                <figcaption>9Lana</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sarmiento-radwimps.png" alt="Radwimps">
+                <figcaption>Radwimps</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sarmiento-love_live.png" alt="Love Live! characters">
+                <figcaption>Love Live!</figcaption>
+            </figure>
+        </div>
+
+        <p>
+            Other than those, I will also add another interest of mine which are vtubers.
+            These are virtual youtubers that use virtual avatars, despite the name, they also stream on various other platforms twitch and bilibili.
+            They originally started in Japan but during the covid pandemic they started to become popular in the west and other countries.
+            Most of the vtubers i watch are from hololive and the others are independent vtubers.
+            The most subscribed vtuber who made the category popular is an english speaking vtuber called Gawr Gura, she was the most popular vtuber until she gruaduated in 2025.
+            Currently a japanese speaking vtuber called Houshou Marine is the most subscribed vtuber on youtube and Ironmouse is the most popular twitch vtuber.
+        </p>
+
+        <p class="more">
+            Go back to <a href="index.html">About the Group</a>
+            or visit <a href="university.html">My University</a>.
+        </p>
+
+    </main>
+
+</body>
+</html>
