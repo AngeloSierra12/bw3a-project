@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My University</title>
     <style>
         @font-face {
             font-family: "Genshin";
@@ -11,11 +11,267 @@
         }
 
         body {
+            margin: 0;
             font-family: "Genshin", Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        nav {
+            background-color: #322fb7;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #6fb3ff;
+        }
+
+        .current {
+            font-weight: bold;
+        }
+
+        .pages a {
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .pages a:hover {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+
+        .pages a.current {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            color: #fff;
+            cursor: pointer;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .dropdown:hover .dropbtn {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown-menu {
+            visibility: hidden;
+            opacity: 0;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            min-width: 160px;
+            padding: 6px 0;
+            background-color: #fff;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: opacity 0.3s, visibility 0.3s;
+            z-index: 10;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            margin: 0;
+            padding: 8px 16px;
+            color: #333;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f0f0f0;
+            color: #322fb7;
+        }
+
+        .dropdown-menu a.current {
+            color: #322fb7;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(50, 47, 183, 0.55), rgba(0, 0, 0, 0.6)), url("images/university-banner.jpg") center / cover;
+            color: #fff;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            margin: 0 0 10px;
+            font-size: 2.4em;
+        }
+
+        .hero p {
+            margin: 0;
+            font-size: 1.1em;
+        }
+
+        .wrap {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #322fb7;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        footer a {
+            color: #1a6fd1;
+            text-decoration: none;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
+
+    <nav>
+        <div class="pages">
+            <a href="index.html">About the Group</a>
+            <a href="university.html" class="current">My University</a>
+        </div>
+        <div class="dropdown">
+            <span class="dropbtn">About Each Member &#9662;</span>
+            <div class="dropdown-menu">
+                <a href="sierraap.html">Sierra</a>
+                <a href="tamayods.html">Tamayo</a>
+                <a href="#">Capuli</a>
+                <a href="#">Sarmiento</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>My University</h1>
+        <p>Bataan Peninsula State University</p>
+    </header>
+
+    <main class="wrap">
+
+        <section>
+            <h2>Bataan Peninsula State University</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.
+            </p>
+
+            <p>
+                Curabitur pretium tincidunt lacus, nulla gravida orci a odio.
+                Nullam varius, turpis et commodo pharetra, est eros bibendum elit.
+                Nec luctus magna felis sollicitudin mauris.
+                Integer in mauris eu nibh euismod gravida.
+                Duis ac tellus et risus vulputate vehicula.
+            </p>
+
+            <p>
+                Donec lobortis risus a elit, etiam tempor ut ullamcorper.
+                Pellentesque habitant morbi tristique senectus et netus et malesuada fames.
+                Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.
+                Mauris placerat eleifend leo, quisque sit amet est et sapien ullamcorper pharetra.
+                Aenean ultricies mi vitae est, mauris placerat eleifend leo.
+            </p>
+
+            <p>
+                Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue.
+                Phasellus ultrices nulla quis nibh, quisque a lectus.
+                Donec consectetuer ligula vulputate sem tristique cursus.
+                Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.
+                Fusce fermentum, nisi quis ultrices tempus, nibh ipsum dapibus magna.
+            </p>
+
+            <p>
+                Morbi in sem quis dui placerat ornare.
+                Pellentesque odio nisi, euismod in, pharetra a, ultricies in, diam.
+                Sed arcu, cras consequat, praesent dapibus neque id cursus faucibus.
+                Quisque volutpat mattis eros, nullam malesuada erat ut turpis.
+                Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+            </p>
+        </section>
+
+        <section>
+            <h2>Bachelor of Science in Information Technology, major in Network and Web Development</h2>
+            <p>
+                BS Information Technology, major in Network and Web Development, also known as BSIT-NW, is a course under the College of Computer Studies and Technology.
+                BSIT and the rest of the CCST currently reside in St. Joseph College in Upper Tuyo, Balanga, Bataan.
+                It's an annex for BPSU main campus.
+                Our program consists of almost everything related to technology and computers, be it animation, programming, cybersecurity, networking, software engineering, game development, and many more.
+                In our case, which is BSIT, our program is a lot more broad compared to the others.
+                And it is the most popular computer and technology related course in all of BPSU.
+            </p>
+
+            <p>
+                Speaking of our specific program, the professors, just like in any other college and professor in BPSU, all of them are specialists in the field and is held to the highest of standard.
+                These professors that is responsible for our education has made a significant, amazing impact on all of us.
+                With not only amazing knowledge of their field, but also their skill in balancing the vibes between a teacher and the person that the student can depend on, along with the skill of teaching, they make even the hardest lessons feel easy to follow.
+                They are always willing to answer our questions, even the ones we are too shy to ask in class.
+                Because of them, BSIT feels less like a course we have to survive and more like one we actually enjoy.
+            </p>
+
+            <p>
+                Donec lobortis risus a elit, etiam tempor ut ullamcorper.
+                Pellentesque habitant morbi tristique senectus et netus et malesuada fames.
+                Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.
+                Mauris placerat eleifend leo, quisque sit amet est et sapien ullamcorper pharetra.
+                Aenean ultricies mi vitae est, mauris placerat eleifend leo.
+            </p>
+
+            <p>
+                Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue.
+                Phasellus ultrices nulla quis nibh, quisque a lectus.
+                Donec consectetuer ligula vulputate sem tristique cursus.
+                Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.
+                Fusce fermentum, nisi quis ultrices tempus, nibh ipsum dapibus magna.
+            </p>
+
+            <p>
+                Morbi in sem quis dui placerat ornare.
+                Pellentesque odio nisi, euismod in, pharetra a, ultricies in, diam.
+                Sed arcu, cras consequat, praesent dapibus neque id cursus faucibus.
+                Quisque volutpat mattis eros, nullam malesuada erat ut turpis.
+                Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        Go back to <a href="index.html">About the Group</a>.
+    </footer>
 
 </body>
 </html>
