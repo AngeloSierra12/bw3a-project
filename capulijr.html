@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About John Carlos Capuli</title>
+    <style>
+        @font-face {
+            font-family: "Genshin";
+            src: local("HYWenHei 85W"), url("fonts/genshin.ttf") format("truetype");
+        }
+
+        body {
+            margin: 0;
+            font-family: "Genshin", Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        nav {
+            background-color: #322fb7;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #6fb3ff;
+        }
+
+        .current {
+            font-weight: bold;
+        }
+
+        .pages a {
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .pages a:hover {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+
+        .pages a.current {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            color: #fff;
+            cursor: pointer;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .dropdown:hover .dropbtn {
+            border-bottom-color: #fff;
+        }
+
+        .dropdown-menu {
+            visibility: hidden;
+            opacity: 0;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            min-width: 160px;
+            padding: 6px 0;
+            background-color: #fff;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: opacity 0.3s, visibility 0.3s;
+            z-index: 10;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            margin: 0;
+            padding: 8px 16px;
+            color: #333;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f0f0f0;
+            color: #322fb7;
+        }
+
+        .dropdown-menu a.current {
+            color: #322fb7;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .photo {
+            text-align: center;
+        }
+
+        .photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        main a {
+            color: #1a6fd1;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        main a:hover {
+            color: #0b3f7a;
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .side {
+            float: right;
+            width: 220px;
+            margin: 0 0 10px 20px;
+        }
+
+        .side.left {
+            float: left;
+            margin: 0 20px 10px 0;
+        }
+
+        figure img.contain {
+            object-fit: contain;
+            background-color: #fff;
+        }
+
+        figure img.full {
+            height: auto;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        h2, .more {
+            clear: both;
+        }
+
+        @media (max-width: 600px) {
+            .side, .side.left {
+                float: none;
+                width: 100%;
+                margin: 0 0 15px;
+            }
+        }
+
+        .more {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="pages">
+            <a href="index.html">About the Group</a>
+            <a href="university.html">My University</a>
+        </div>
+        <div class="dropdown">
+            <span class="dropbtn">About Each Member &#9662;</span>
+            <div class="dropdown-menu">
+                <a href="sierraap.html">Sierra</a>
+                <a href="tamayods.html">Tamayo</a>
+                <a href="capulijr.html" class="current">Capuli</a>
+                <a href="#">Sarmiento</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <h1>About John Carlos R. Capuli</h1>
+
+        <div class="photo">
+            <img src="images/capuli.jpg" alt="Capuli playing guitar under a tree, and Capuli sitting in a wicker chair">
+        </div>
+
+        <h2>Background</h2>
+        <p>
+            Helloo, my name is John Carlos R. Capuli, a 3rd year Bachelor of Science in Information Technology student at Bataan Peninsula State University.
+            I was born on January 22, 2006 in Saudi Arabia, where I spent the first five years of my life before moving to the Philippines, where I grew up.
+            I'm currently 20 years old and turning 21 this coming January.
+            Honestly, nothing really makes me stand out, since I've always been the quiet type, the kind of guy who doesn't appear unless mentioned or needed.
+            I like to call myself a jack of all trades but master of none, as I've picked up a lot of skills along the way, like playing the guitar.
+            If there's one thing I'm truly proud of, it's performing and playing my guitar on stage at different events, despite my shyness.
+        </p>
+
+        <h2>Family</h2>
+        <figure class="side">
+            <img src="images/capuli-family.jpg" alt="The Capuli family together on a sofa">
+            <figcaption>My family</figcaption>
+        </figure>
+        <p>
+            My family may be spread out, but they mean everything to me.
+            My mother is currently working overseas in Malta, Europe, providing for both me and my little brother.
+            I also have two older half siblings, a brother and a sister, but since they both have families of their own, we rarely get to see each other anymore.
+            Even though I'm the middle child, I see myself as the panganay of our home, because ever since our father left, I've been the one taking care of the household and all its responsibilities.
+            It can be exhausting and draining, but I refuse to give up.
+            My mother is sacrificing so much in another country so that my little brother and I can reach our dreams, and that alone is enough to keep me going.
+        </p>
+
+        <h2>Interests</h2>
+        <p>
+            If there's one thing I'm truly interested in, it's music.
+            Some of the artists I love listening to are LANY, Taylor Swift, and The 1975, and their songs have been with me through a lot of moments in my life.
+            Aside from music, I also love playing video games, especially Genshin Impact, Mobile Legends, and Valorant.
+            Whether I'm exploring a whole new world or competing in a match with friends, games are one of the ways I get to unwind.
+            Music and games may seem simple, but they're a big part of who I am and what I enjoy every day.
+        </p>
+        <div class="gallery">
+            <figure>
+                <img src="images/capuli-music.jpg" alt="About You by The 1975 playing on Spotify">
+                <figcaption>Music</figcaption>
+            </figure>
+            <figure>
+                <img src="images/capuli-setup.jpg" alt="Capuli's gaming setup">
+                <figcaption>My gaming setup</figcaption>
+            </figure>
+            <figure>
+                <img src="images/capuli-driving.jpg" alt="Driving on a rainy road">
+                <figcaption>Driving</figcaption>
+            </figure>
+        </div>
+
+        <h2>Hobbies</h2>
+        <figure class="side">
+            <img src="images/capuli-guitar.jpg" alt="Capuli's acoustic guitar on a field at sunset">
+            <figcaption>Playing my guitar</figcaption>
+        </figure>
+        <p>
+            One of my favorite hobbies is playing my guitar.
+            Both music and playing the guitar somehow soothe my soul and ease all the pain and burdens I'm carrying.
+            Whenever things get heavy, picking up my guitar is one of the ways I find peace.
+            I also love to drive around, even if there's no destination in mind.
+            Just being on the road with some music playing gives me a break from everything and lets me clear my head.
+        </p>
+
+        <h2>Goals</h2>
+        <figure class="side left">
+            <img src="images/capuli-goals.jpg" alt="Capuli with his family on the sofa" class="full">
+            <figcaption>The reason I keep going</figcaption>
+        </figure>
+        <p>
+            My first and most immediate goal is to finish college and earn my degree in Information Technology.
+            From there, I plan to slowly build a career related to my course and land a stable job that I can be proud of.
+            Everything I'm working toward is for my family, especially my mother, whom I want to make proud and repay for every sacrifice she has made for us.
+            I also want to be there for my little brother and help him graduate with a college diploma of his own.
+            Someday, I hope to marry the woman I love and build a happy, comfortable life together, free from any financial worries.
+        </p>
+
+        <p class="more">
+            Go back to <a href="index.html">About the Group</a>
+            or visit <a href="university.html">My University</a>.
+        </p>
+
+    </main>
+
+</body>
+</html>
