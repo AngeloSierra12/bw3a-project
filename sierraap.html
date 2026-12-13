@@ -5,9 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Sierra</title>
     <style>
+        @font-face {
+            font-family: "Genshin";
+            src: local("HYWenHei 85W"), url("fonts/genshin.ttf") format("truetype");
+        }
+
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: "Genshin", Arial, sans-serif;
             background-color: #f4f4f4;
             color: #333;
         }
@@ -120,18 +125,14 @@
         }
 
         .photo img {
-            width: 250px;
-            height: 250px;
-            object-fit: cover;
+            display: block;
+            width: 100%;
+            height: auto;
             border-radius: 8px;
         }
 
         p {
             line-height: 1.7;
-        }
-
-        .sierra-photo {
-            object-position: center 75%;
         }
 
         main a {
@@ -143,6 +144,59 @@
 
         main a:hover {
             color: #0b3f7a;
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .side {
+            float: right;
+            width: 220px;
+            margin: 0 0 10px 20px;
+        }
+
+        .side.left {
+            float: left;
+            margin: 0 20px 10px 0;
+        }
+
+        figure img.contain {
+            object-fit: contain;
+            background-color: #fff;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        h2, .more {
+            clear: both;
+        }
+
+        @media (max-width: 600px) {
+            .side, .side.left {
+                float: none;
+                width: 100%;
+                margin: 0 0 15px;
+            }
         }
 
         .more {
@@ -174,52 +228,81 @@
         <h1>About Sierra</h1>
 
         <div class="photo">
-            <img src="images/sierra.jpg" alt="Sierra" class="sierra-photo">
+            <img src="images/sierra.jpg" alt="Sierra">
         </div>
 
         <h2>Background</h2>
         <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
-            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
-            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.
+            I was Born on the 12th of january 2005. in baliwag bulacan. am the youngest of 3 and we currenly live in Bataan.
+            we once migrated to Malaysia for half a decade for my dads work and a better life. eventually though due to some
+            unforseen circumstances we were forced back home and i was forced to adjust to this countrys culture and life
+            ever since then, im still re-adjusting wit hte way filipinos do stuff. and to this day im still bad at
+            tagalog an dall things pinoy
         </p>
 
         <h2>Family</h2>
+        <figure class="side">
+            <img src="images/sierra-family.jpg" alt="The Sierra family">
+            <figcaption>My family</figcaption>
+        </figure>
         <p>
-            Curabitur pretium tincidunt lacus, nulla gravida orci a odio.
-            Nullam varius, turpis et commodo pharetra, est eros bibendum elit.
-            Nec luctus magna felis sollicitudin mauris.
-            Integer in mauris eu nibh euismod gravida.
-            Duis ac tellus et risus vulputate vehicula.
+            My Family roots are mostly traced to the moe northern part of luzon. in particular the nieva viscaya-nueva ecjica
+            parts. my dad is the eldest of 6. my mom is the 5th out of 6. both my grandfatheers from both side shave the same name.
+            my sister graduated from PUP as an engineer and my brother graduated in heroes college as an IT. unkown to us. we were
+            activly setting up our careers tords the comapny my dad ecentually founded
         </p>
 
         <h2>Interests</h2>
         <p>
-            Donec lobortis risus a elit, etiam tempor ut ullamcorper.
-            Pellentesque habitant morbi tristique senectus et netus et malesuada fames.
-            Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.
-            Mauris placerat eleifend leo, quisque sit amet est et sapien ullamcorper pharetra.
-            Aenean ultricies mi vitae est, mauris placerat eleifend leo.
+            Anime and music and games, typically though these arent isolated. because they all in a bundle with: Creative Writing. 
+            the amount of one-shot stories ive done thanks to getting inspo from anime and music is tremendous. 
+            my interests somehow always include some form of creativity and it has been this  way since i was a child 
+            thanks to the rising popualrity and my luck of having a computer and a dad who purcaced minecraft for us back
+            in 2009
         </p>
+        <div class="gallery">
+            <figure>
+                <img src="images/sierra-anime.jpg" alt="K Project anime poster">
+                <figcaption>Anime: K Project</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sierra-music.jpg" alt="Ado World Tour 2025 Hibana poster">
+                <figcaption>Music: Ado</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sierra-writing.jpg" alt="String Theory cover art">
+                <figcaption>Creative writing</figcaption>
+            </figure>
+            <figure>
+                <img src="images/sierra-minecraft.jpg" alt="Minecraft">
+                <figcaption>Minecraft since 2009</figcaption>
+            </figure>
+        </div>
 
         <h2>Hobbies</h2>
+        <figure class="side">
+            <img src="images/sierra-g29.jpg" alt="Sim racing rig with a Logitech G29 wheel">
+            <figcaption>My G29 racing setup</figcaption>
+        </figure>
         <p>
-            Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue.
-            Phasellus ultrices nulla quis nibh, quisque a lectus.
-            Donec consectetuer ligula vulputate sem tristique cursus.
-            Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.
-            Fusce fermentum, nisi quis ultrices tempus, nibh ipsum dapibus magna.
+            Writing stories based on what i day dreamed or thought of as music plays. i also liek to just day deram while music is on. 
+            i eat and watch anime at teh same time always. sleeping. a lot of sleeping. but mostly alsol playing signel player games. 
+            either creative sanboxes like Gmod or cars. like F1 25, nfs, asseto corsa. i even have a g29. a gaming accessory that emulates
+            a car wheel and pedals.
         </p>
 
         <h2>Goals</h2>
+        <figure class="side left">
+            <img src="images/sierra-company.jpg" alt="AB Sierra Enterprise Company logo" class="contain">
+            <figcaption>Inheriting the family company</figcaption>
+        </figure>
         <p>
-            Morbi in sem quis dui placerat ornare.
-            Pellentesque odio nisi, euismod in, pharetra a, ultricies in, diam.
-            Sed arcu, cras consequat, praesent dapibus neque id cursus faucibus.
-            Quisque volutpat mattis eros, nullam malesuada erat ut turpis.
-            Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.
+            i have no clear goals like darren who wants to be a teacher in japan and is activly working hard through 
+            steps to getting there, nor do i have any aspiratrions of my own. specially after the emergence of ai in proggramming 
+            and the unsustainability of game development in this country and economy. i once wanted to be a pilot. bu thanks to 
+            money being a problem back then i was not able to pursue such a career. but now. thanks to my dads pushing me to
+            know the ins and outs of the company i am born anew. i now have a goal: to graduate and inherit my dad company while 
+            expanding it
         </p>
 
         <p class="more">
